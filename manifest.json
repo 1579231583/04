@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "代码指令存储器",
+  "version": "1.0",
+  "description": "用于存储和复制简易代码指令的浏览器插件",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "代码指令存储器"
+  },
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
